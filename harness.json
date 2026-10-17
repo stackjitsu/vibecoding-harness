@@ -1,0 +1,29 @@
+{
+  "$schema": "./schemas/harness.schema.json",
+  "schemaVersion": 1,
+  "status": "template",
+  "project": {
+    "name": "replace-with-project-name",
+    "goal": "replace-with-pinned-project-goal"
+  },
+  "architecture": {
+    "contextMap": "docs/architecture/context-map.md",
+    "contexts": []
+  },
+  "validation": {
+    "adapter": {
+      "status": "unconfigured",
+      "name": ""
+    },
+    "requiredChecks": [
+      "format",
+      "lint",
+      "static",
+      "unit",
+      "contract",
+      "fuzz-smoke",
+      "fuzz-full"
+    ],
+    "commands": {}
+  }
+}
